@@ -1,0 +1,147 @@
+body {
+  width: 620px;
+  margin: 0 auto;
+  background: #fff;
+  font-family: "Inter", sans-serif;
+  color: #212335;
+  font-size: 14px;
+  font-weight: 400;
+}
+header {
+  background-color: #EFEEEA;
+  text-align: center;
+  padding: 13.23px 0;
+}
+header a {
+  display: inline-block;
+}
+section {
+  padding: 16px 12px 9.07px;
+}
+.banner_area {
+  position: relative;
+}
+.banner_area img {
+  width: 100%;
+}
+.context_area {
+  background-color: #F1F1F1;
+  margin-top: 5.91px;
+  padding: 26.22px 23.51px 38.37px;
+}
+.first_para {
+  font-size: 18px;
+  line-height: 26px;
+  letter-spacing: -0.32px;
+  margin-top: 0;
+  font-weight: 300;
+}
+.context_label {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 26px;
+  letter-spacing: -0.32px;
+  display: block;
+  cursor: text;
+}
+.context_link_area {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 17.98px 21.49px;
+  margin-top: 10.2px;
+}
+.context_link_area p {
+  margin-top: 0;
+  font-size: 14px;
+  line-height: 26px;
+  letter-spacing: -0.32px;
+  margin-bottom: 7px;
+  font-weight: 300;
+}
+.context_link_area p:last-child {
+  margin-bottom: 0;
+}
+.context_link_area p a {
+  font-weight: 500;
+  color: #243BF3;
+  display: inline-block;
+  margin-right: 10px;
+}
+.last_label {
+  margin-top: 16.03px;
+}
+.last_para {
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: -0.32px;
+  color: #000;
+  margin: 13px 0 0;
+  font-weight: 300;
+}
+.mail_section {
+  margin-top: 81.34px;
+}
+.reagrds_label {
+  font-size: 14px;
+}
+.mail_link {
+  text-decoration: none;
+}
+.social_link {
+  margin: 14px 0 0 -4px;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+.social_link li {
+  margin: 0;
+  padding: 0 4px;
+  display: inline-block;
+}
+.social_link li a {
+  display: inline-block;
+}
+.notification_area {
+  background-color: #EAEBF8;
+  padding: 16px 70px;
+  margin-top: 11.81px;
+}
+.notification_para {
+  color: #212335;
+  font-size: 12px;
+  line-height: 16px;
+  text-align: center;
+  margin: 0;
+}
+footer {
+  background-color: #212335;
+  text-align: center;
+}
+footer ul {
+  margin: 0;
+  padding: 14.61px;
+  list-style: none;
+}
+footer ul li {
+  margin: 0 5px;
+  padding: 0;
+  display: inline-block;
+  color: #fff;
+  font-size: 11px;
+  line-height: 16px;
+  letter-spacing: -0.32px;
+  position: relative;
+}
+footer ul li::before {
+  content: '';
+  width: 1px;
+  height: 100%;
+  background-color: #fff;
+  position: absolute;
+  top: 0;
+  left: -7.5px;
+}
+footer ul li:first-child:before {
+  display: none;
+}

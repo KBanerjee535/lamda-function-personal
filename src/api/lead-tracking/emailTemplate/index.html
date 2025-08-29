@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Email Template</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <style>
+      body {
+        width: 620px;
+        margin: 0 auto;
+        background: #fff;
+        font-family: "Inter", sans-serif;
+        color: #212335;
+        font-size: 14px;
+        font-weight: 400;
+      }
+      header {
+        background-color: #EFEEEA;
+        text-align: center;
+        padding: 13.23px 0;
+      }
+      header a {
+        display: inline-block;
+      }
+      section {
+        padding: 16px 12px 9.07px;
+      }
+      .banner_area {
+        position: relative;
+      }
+      .banner_area img {
+        width: 100%;
+      }
+      .context_area {
+        background-color: #F1F1F1;
+        margin-top: 5.91px;
+        padding: 26.22px 23.51px 38.37px;
+      }
+      .first_span {
+        font-size: 18px;
+        letter-spacing: -0.32px;
+        font-weight: 300;
+        line-height: 1.4;
+        display: block;
+      }
+      .first_para {
+        font-size: 18px;
+        letter-spacing: -0.32px;
+        margin: 10px 0 0;
+        font-weight: 300;
+        line-height: 1.4;
+        display: block;
+      }
+      .context_label {
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 1.6;
+        letter-spacing: -0.32px;
+        display: block;
+        cursor: text;
+      }
+      .context_link_area {
+        background-color: #fff;
+        border-radius: 10px;
+        padding: 17.98px 21.49px;
+        margin-top: 10.2px;
+      }
+      .context_link_area p {
+        margin-top: 0;
+        font-size: 14px;
+        line-height: 1.8;
+        letter-spacing: -0.32px;
+        margin-bottom: 7px;
+        font-weight: 300;
+      }
+      .context_link_area p:last-child {
+        margin-bottom: 0;
+      }
+      .context_link_area p a {
+        font-weight: 600;
+        color: #243BF3;
+        display: inline-block;
+        margin-right: 10px;
+      }
+      .last_label {
+        margin-top: 16.03px;
+      }
+      .last_para {
+        font-size: 14px;
+        line-height: 1.5;
+        letter-spacing: -0.32px;
+        color: #000;
+        margin: 13px 0 0;
+        font-weight: 300;
+      }
+      .mail_section {
+        margin-top: 81.34px;
+      }
+      .reagrds_label {
+        font-size: 14px;
+      }
+      .mail_link {
+        text-decoration: none;
+        color: #000;
+      }
+      .social_link {
+        margin: 14px 0 0 -4px;
+        padding: 0;
+        list-style: none;
+        display: flex;
+        align-items: center;
+      }
+      .social_link li {
+        margin: 0;
+        padding: 0 4px;
+        display: inline-block;
+      }
+      .social_link li a {
+        display: inline-block;
+        width: 15px;
+      }
+      .social_link li a img {
+        width: 100%;
+      }
+      .notification_area {
+        background-color: #EAEBF8;
+        padding: 16px 70px;
+        margin-top: 11.81px;
+      }
+      .notification_para {
+        color: #212335;
+        font-size: 12px;
+        line-height: 1.3;
+        text-align: center;
+        margin: 0;
+      }
+      footer {
+        background-color: #212335;
+        text-align: center;
+      }
+      footer ul {
+        margin: 0;
+        padding: 14.61px;
+        list-style: none;
+      }
+      footer ul li {
+        margin: 0 5px;
+        padding: 0;
+        display: inline-block;
+        color: #fff;
+        font-size: 11px;
+        line-height: 1.4;
+        letter-spacing: -0.32px;
+        position: relative;
+      }
+      footer ul li::before {
+        content: '';
+        width: 1px;
+        height: 100%;
+        background-color: #fff;
+        position: absolute;
+        top: 0;
+        left: -7.5px;
+      }
+      footer ul li:first-child:before {
+        display: none;
+      }
+    </style>
+
+  </head>
+  <body>
+    <header>
+      <a href="https://www.designstudiouiux.com/">
+        <img src="https://media.designstudiouiux.com/email-template/logo.png" />
+      </a>
+    </header>
+    <section>
+      <div class="banner_area">
+        <img src="https://media.designstudiouiux.com/email-template/banner.jpg" />
+      </div>
+      <div class="context_area">
+        <span class="first_para">Hi {{name}},</span>
+        <p class="first_para">Thank you for reaching out to us! We’ve received your inquiry and one of our team members will be in touch with you shortly.</p>
+        <span class="context_label last_label">In the meantime, feel free to explore more about us:</span>
+        <div class="context_link_area">
+          <p><a href="https://www.designstudiouiux.com/about/">About Us</a> Learn who we are and what drives us</p>
+          <p><a href="https://www.designstudiouiux.com/ui-ux-design-case-study/">Our Works</a> See our latest design and development projects</p>
+          <p><a href="https://www.designstudiouiux.com">Visit Our Website</a> Explore all our services and insights</p>
+        </div>
+        <span class="context_label last_label">What’s next?</span>
+        <p class="last_para">We’ll review your request and get back to you within 24 hours to schedule a quick discovery call or provide more information based on your needs.</p>
+        <div class="mail_section">
+          <p class="last_para">Warm regards,</p>
+          <span class="context_label reagrds_label">The Design Studio UI/UX</span>
+          <a href="mailto:hello@designstudiouiux.com" class="last_para mail_link" style="color: #000;">hello@designstudiouiux.com</a>
+        </div>
+        <ul class="social_link">
+          <li>
+            <a href="https://www.designstudiouiux.com/" target="_blank">
+              <img src="https://media.designstudiouiux.com/email-template/web.png" />
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/company/design-studio-india/" target="_blank">
+              <img src="https://media.designstudiouiux.com/email-template/linkedin.png" />
+            </a>
+          </li>
+          <li>
+            <a href="https://x.com/design__studio" target="_blank">
+              <img src="https://media.designstudiouiux.com/email-template/x.png" />
+            </a>
+          </li>
+          <li>
+            <a href="https://dribbble.com/design-studio" target="_blank">
+              <img src="https://media.designstudiouiux.com/email-template/dribbble.png" />
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="notification_area">
+        <p class="notification_para">You're receiving this email because you submitted a form on our website. If this wasn’t you, feel free to ignore this email.</p>
+      </div>
+    </section>
+    <footer>
+      <ul>
+        <li>&copy; 2025 Design Studio UI UX</li>
+        <li>All Rights Reserved</li>
+      </ul>
+    </footer>
+  </body>
+</html>

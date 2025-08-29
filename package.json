@@ -1,0 +1,33 @@
+{
+  "name": "itobuz-form",
+  "dependencies": {
+    "@aws-sdk/client-ses": "^3.839.0",
+    "@sentry/serverless": "7.114.0",
+    "aws-lambda": "^1.0.7",
+    "axios": "^1.8.4",
+    "cors": "^2.8.5",
+    "date-fns": "^4.1.0",
+    "date-fns-tz": "^3.2.0",
+    "googleapis": "^144.0.0",
+    "handlebars": "^4.7.8",
+    "mongodb": "^6.16.0",
+    "multer": "1.4.5-lts.1",
+    "nodemailer": "^6.9.15",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/axios": "^0.9.36",
+    "@types/cors": "^2.8.17",
+    "@types/formidable": "^3.4.5",
+    "@types/multer": "^1.4.12",
+    "@types/nodemailer": "^6.4.16",
+    "dotenv-cli": "^7.4.2",
+    "esbuild": "^0.23.1",
+    "typescript": "^5.6.2"
+  },
+  "scripts": {
+    "deploy": "sh deploy.sh",
+    "development": "dotenv npx tsx src/api/design-studio-agency-form/index.ts",
+    "local-test": "dotenv npx tsx"
+  }
+}
